@@ -1,71 +1,34 @@
-# AI Tool-Calling Project
+# Agentic AI Lab
 
-## Project Overview
+A collection of hands-on projects exploring AI agents, tool calling, automation, and practical AI applications.
 
-This project demonstrates how an AI model can use a Python function to retrieve product prices from a local JSON file.
+## Projects
 
-The AI model can request the `lookup_price()` function when a user asks about a product's price.
+### Quest 01 – AI Tool Calling
+A Python project designed to demonstrate how an AI model can use a function to retrieve product prices from a local JSON file.
+
+**Status:** Code prepared; live AI model tool calling still needs to be tested.
+
+[View Quest 01](Quest-01-AI-Tool-Calling/)
+
+### Quest 02 – Daily Technology News Digest
+A Python-based RSS news digest that collects technology news from five sources and generates a daily five-story report with source links and content ideas.
+
+**Status:** Working RSS digest generated successfully.
+
+[View Quest 02](Quest-02-Daily-Tech-Digest/)
 
 ## Technologies Used
 
 - Python
-- OpenAI Python Library
 - JSON
-- python-dotenv
+- RSS Feeds
+- Git and GitHub
 
-## Project Files
+## Purpose
 
-- `main.py` – Contains the product lookup function and AI tool-calling logic.
-- `products.json` – Stores product names and their prices.
-- `requirements.txt` – Lists the required Python packages.
-- `.env` – Stores the API key securely.
-- `.gitignore` – Prevents sensitive and unnecessary files from being uploaded.
+To develop practical AI and software engineering skills through hands-on projects, experimentation, and continuous learning.
 
-## How the Tool-Use Loop Works
+---
 
-1. **User Input:** The user asks a question, such as "What is the price of a laptop?"
-2. **AI Decision:** The AI model receives the question and the available tool description.
-3. **Function Call:** If the model decides it needs the product price, it requests the `lookup_price` function with the product name.
-4. **Function Execution:** Python executes the function and searches the local `products.json` file.
-5. **Tool Result:** The function returns the product price or "Product not found".
-6. **AI Response:** Python sends the result back to the AI model, which generates a response for the user.
-
-## Example Product Data
-
-The `products.json` file contains:
-
-- Laptop: 150000
-- Mouse: 2500
-- Keyboard: 5000
-- Monitor: 35000
-- Headphones: 4500
-
-## Installation
-
-Install the required packages:
-
-```bash
-pip install -r requirements.txt
-```
-
-Add an authorized API key to the `.env` file:
-
-```text
-OPENAI_API_KEY=your_api_key_here
-```
-
-Run the project:
-
-```bash
-python main.py
-```
-
-## Expected Example
-
-**User:** What is the price of a laptop?
-
-**AI:** The price of a laptop is 150000.
-
-## Security
-
-The API key is stored in the `.env` file and should never be uploaded to GitHub.
+**Created by Rida Khan**
